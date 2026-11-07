@@ -1,0 +1,174 @@
+[
+  {
+    "slug": "ruta-1",
+    "no": 1,
+    "title": {
+      "sr": "Veče u Kinoteci",
+      "en": "Kinoteka evening"
+    },
+    "stops": [
+      "jugoslovenska-kinoteka",
+      "sentimenti",
+      "axiom-beograd"
+    ],
+    "legsM": [
+      232,
+      518
+    ],
+    "walkMin": 9
+  },
+  {
+    "slug": "ruta-2",
+    "no": 2,
+    "title": {
+      "sr": "Pozorišno veče",
+      "en": "Theatre night"
+    },
+    "stops": [
+      "narodno-pozoriste",
+      "bad-ramen",
+      "ananasa-tri"
+    ],
+    "legsM": [
+      255,
+      1030
+    ],
+    "walkMin": 16
+  },
+  {
+    "slug": "ruta-3",
+    "no": 3,
+    "title": {
+      "sr": "Popodne u Narodnom muzeju",
+      "en": "National Museum afternoon"
+    },
+    "stops": [
+      "narodni-muzej-srbije",
+      "majstor-i-margarita",
+      "leila-records"
+    ],
+    "legsM": [
+      437,
+      682
+    ],
+    "walkMin": 14
+  },
+  {
+    "slug": "ruta-4",
+    "no": 4,
+    "title": {
+      "sr": "Galerija i Kosančićev venac",
+      "en": "Gallery and Kosančićev venac"
+    },
+    "stops": [
+      "galerija-sanu",
+      "thyme-streetfood-breakfast",
+      "leposava-bar"
+    ],
+    "legsM": [
+      359,
+      369
+    ],
+    "walkMin": 9
+  },
+  {
+    "slug": "ruta-5",
+    "no": 5,
+    "title": {
+      "sr": "Iluzije i kokteli",
+      "en": "Illusions and cocktails"
+    },
+    "stops": [
+      "muzej-iluzija",
+      "birds",
+      "kafe-bar-blaznavac"
+    ],
+    "legsM": [
+      925,
+      715
+    ],
+    "walkMin": 20
+  },
+  {
+    "slug": "ruta-6",
+    "no": 6,
+    "title": {
+      "sr": "Zalazak sunca na tvrđavi",
+      "en": "Fortress sunset"
+    },
+    "stops": [
+      "kalemegdan",
+      "pizzeria-di-karpuzzi",
+      "umami-cocktail-bar"
+    ],
+    "legsM": [
+      916,
+      1235
+    ],
+    "walkMin": 27
+  },
+  {
+    "slug": "ruta-7",
+    "no": 7,
+    "title": {
+      "sr": "Bioskop i slatkiši",
+      "en": "Cinema and sweets"
+    },
+    "stops": [
+      "bioskop-zvezda",
+      "balkan-baklava"
+    ],
+    "legsM": [
+      888
+    ],
+    "walkMin": 11
+  },
+  {
+    "slug": "ruta-8",
+    "no": 8,
+    "title": {
+      "sr": "Botanička bašta i suši",
+      "en": "Botanical garden and sushi"
+    },
+    "stops": [
+      "botanicka-basta-jevremovac",
+      "moon-sushi-fusion-food"
+    ],
+    "legsM": [
+      877
+    ],
+    "walkMin": 11
+  },
+  {
+    "slug": "ruta-9",
+    "no": 9,
+    "title": {
+      "sr": "Palata nauke i indijska večera",
+      "en": "Palata nauke and Indian dinner"
+    },
+    "stops": [
+      "palata-nauke",
+      "maikhana-the-indian-restaurant"
+    ],
+    "legsM": [
+      823
+    ],
+    "walkMin": 10
+  },
+  {
+    "slug": "ruta-10",
+    "no": 10,
+    "title": {
+      "sr": "Savremena umetnost i kafa",
+      "en": "Contemporary art and coffee"
+    },
+    "stops": [
+      "muzej-savremene-umetnosti",
+      "popy-coffee-family"
+    ],
+    "legsM": [
+      1271
+    ],
+    "walkMin": 16
+  }
+]
