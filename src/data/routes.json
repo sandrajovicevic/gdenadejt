@@ -1,11 +1,12 @@
 [
   {
-    "slug": "ruta-1",
+    "slug": "vece-u-kinoteci",
     "no": 1,
     "title": {
-      "sr": "Veče u Kinoteci",
-      "en": "Kinoteka evening"
+      "sr": "Film u Kinoteci, pa na večeru",
+      "en": "A film at Kinoteka, then dinner"
     },
+    "blurb": null,
     "stops": [
       "jugoslovenska-kinoteka",
       "sentimenti",
@@ -15,15 +16,17 @@
       232,
       518
     ],
-    "walkMin": 9
+    "walkMin": 9,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-2",
+    "slug": "pozorisno-vece",
     "no": 2,
     "title": {
       "sr": "Pozorišno veče",
-      "en": "Theatre night"
+      "en": "A night at the theatre"
     },
+    "blurb": null,
     "stops": [
       "narodno-pozoriste",
       "bad-ramen",
@@ -33,15 +36,17 @@
       255,
       1030
     ],
-    "walkMin": 16
+    "walkMin": 16,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-3",
+    "slug": "popodne-u-narodnom-muzeju",
     "no": 3,
     "title": {
       "sr": "Popodne u Narodnom muzeju",
-      "en": "National Museum afternoon"
+      "en": "An afternoon at the National Museum"
     },
+    "blurb": null,
     "stops": [
       "narodni-muzej-srbije",
       "majstor-i-margarita",
@@ -51,15 +56,17 @@
       437,
       682
     ],
-    "walkMin": 14
+    "walkMin": 14,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-4",
+    "slug": "galerija-i-kosancicev-venac",
     "no": 4,
     "title": {
-      "sr": "Galerija i Kosančićev venac",
-      "en": "Gallery and Kosančićev venac"
+      "sr": "Od galerije do Kosančićevog venca",
+      "en": "From the gallery to Kosančićev venac"
     },
+    "blurb": null,
     "stops": [
       "galerija-sanu",
       "thyme-streetfood-breakfast",
@@ -69,15 +76,17 @@
       359,
       369
     ],
-    "walkMin": 9
+    "walkMin": 9,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-5",
+    "slug": "iluzije-i-kokteli",
     "no": 5,
     "title": {
-      "sr": "Iluzije i kokteli",
-      "en": "Illusions and cocktails"
+      "sr": "Iluzije, klopa i piće",
+      "en": "Illusions, food and drinks"
     },
+    "blurb": null,
     "stops": [
       "muzej-iluzija",
       "birds",
@@ -87,15 +96,17 @@
       925,
       715
     ],
-    "walkMin": 20
+    "walkMin": 21,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-6",
+    "slug": "zalazak-sunca-na-tvrdjavi",
     "no": 6,
     "title": {
-      "sr": "Zalazak sunca na tvrđavi",
-      "en": "Fortress sunset"
+      "sr": "Zalazak sunca na Kalemegdanu",
+      "en": "Sunset at Kalemegdan"
     },
+    "blurb": null,
     "stops": [
       "kalemegdan",
       "pizzeria-di-karpuzzi",
@@ -105,15 +116,17 @@
       916,
       1235
     ],
-    "walkMin": 27
+    "walkMin": 26,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-7",
+    "slug": "bioskop-i-slatkisi",
     "no": 7,
     "title": {
-      "sr": "Bioskop i slatkiši",
-      "en": "Cinema and sweets"
+      "sr": "Bioskop i nešto slatko",
+      "en": "A film and something sweet"
     },
+    "blurb": null,
     "stops": [
       "bioskop-zvezda",
       "balkan-baklava"
@@ -121,15 +134,17 @@
     "legsM": [
       888
     ],
-    "walkMin": 11
+    "walkMin": 11,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-8",
+    "slug": "botanicka-basta-i-susi",
     "no": 8,
     "title": {
       "sr": "Botanička bašta i suši",
-      "en": "Botanical garden and sushi"
+      "en": "Botanical Garden and sushi"
     },
+    "blurb": null,
     "stops": [
       "botanicka-basta-jevremovac",
       "moon-sushi-fusion-food"
@@ -137,15 +152,17 @@
     "legsM": [
       877
     ],
-    "walkMin": 11
+    "walkMin": 11,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-9",
+    "slug": "palata-nauke-i-indijska-vecera",
     "no": 9,
     "title": {
-      "sr": "Palata nauke i indijska večera",
-      "en": "Palata nauke and Indian dinner"
+      "sr": "Palata nauke i indijska kuhinja",
+      "en": "Palata nauke and Indian food"
     },
+    "blurb": null,
     "stops": [
       "palata-nauke",
       "maikhana-the-indian-restaurant"
@@ -153,22 +170,25 @@
     "legsM": [
       823
     ],
-    "walkMin": 10
+    "walkMin": 10,
+    "crossesRiver": false
   },
   {
-    "slug": "ruta-10",
+    "slug": "savremena-umetnost-i-kafa",
     "no": 10,
     "title": {
       "sr": "Savremena umetnost i kafa",
       "en": "Contemporary art and coffee"
     },
+    "blurb": null,
     "stops": [
       "muzej-savremene-umetnosti",
       "popy-coffee-family"
     ],
     "legsM": [
-      1271
+      null
     ],
-    "walkMin": 16
+    "walkMin": null,
+    "crossesRiver": true
   }
 ]

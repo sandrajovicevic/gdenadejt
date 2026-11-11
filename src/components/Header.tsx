@@ -1,27 +1,30 @@
+import Link from "next/link";
+import { HeaderNav } from "@/components/HeaderNav";
+import { Heart } from "@/components/Icons";
 import type { Dict, Lang } from "@/lib/i18n";
-import { LANGS } from "@/lib/i18n";
-import { Heart } from "@/components/Stickers";
+import { localePath, paths } from "@/lib/site";
 
 export function Header({ lang, dict }: { lang: Lang; dict: Dict }) {
+  const home = localePath(lang);
   return (
     <header className="header">
       <div className="wrap header-in">
-        <a className="logo" href={`/${lang}`}>
+        <Link className="logo" href={home} aria-label={dict.homeLinkLabel}>
           <Heart size={34} />
           <span>{dict.siteName}</span>
-        </a>
-        <nav className="nav" aria-label={dict.navLabel}>
-          <a href="#mesta">{dict.navPlaces}</a>
-          <a href="#mapa">{dict.navMap}</a>
-          <a href="#o-nama">{dict.navAbout}</a>
-          <span className="lang" role="group" aria-label={dict.langLabel}>
-            {LANGS.map((l) => (
-              <a key={l} href={`/${l}`} lang={l} aria-current={l === lang ? "true" : undefined}>
-                {l.toUpperCase()}
-              </a>
-            ))}
-          </span>
-        </nav>
+        </Link>
+        <HeaderNav
+          lang={lang}
+          navLabel={dict.navLabel}
+          langLabel={dict.langLabel}
+          switchLabels={{ sr: dict.langSwitchSr, en: dict.langSwitchEn }}
+          items={[
+            { href: `${home}#mapa`, label: dict.navMap },
+            { href: `${home}#rute`, label: dict.navRoutes },
+            { href: `${home}#mesta`, label: dict.navPlaces },
+            { href: localePath(lang, paths.page("o-nama")), label: dict.navAbout, page: true },
+          ]}
+        />
       </div>
     </header>
   );
