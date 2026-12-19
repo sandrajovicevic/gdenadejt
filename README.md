@@ -1,5 +1,7 @@
 # gdenadejt.rs
 
+[![CI](https://github.com/sandrajovicevic/gdenadejt/actions/workflows/ci.yml/badge.svg)](https://github.com/sandrajovicevic/gdenadejt/actions/workflows/ci.yml)
+
 Belgrade date ideas: a curated map of places we actually went to, filters, and ready-made routes. Serbian first, English toggle.
 A personal side project, built end to end by me (product, data model, design, code, deployment).
 
@@ -23,7 +25,7 @@ self-hosted fonts. Data pipeline in Python (Excel to JSON) and Node (build-time 
 - **No invented facts.** A place page shows only what we typed ourselves: our take, what to order, opening hours with the
   date we checked them, what we spent. Google ratings, reviews, photos and any AI-drafted text are never imported. A missing
   field is hidden, not filled in.
-- **The data is checked on every build.** `scripts/check_data.mjs` runs before `next build` and fails it on broken coordinates,
+- **The data is checked on every build, and the check itself is tested.** `scripts/check_data.mjs` runs before `next build` and fails it on broken coordinates,
   duplicate slugs, routes that point to missing places, or fields that need a stated basis (for example a "friendly to LGBT
   guests" claim needs the reason written down, otherwise it is switched off).
 - **Fully static.** Every page is pre-rendered (about 90), so the site is fast, cheap to host and has nothing to attack on the
@@ -57,6 +59,9 @@ self-hosted fonts. Data pipeline in Python (Excel to JSON) and Node (build-time 
     npm install
     npm run dev          # http://localhost:3000, redirects to /sr
     npm run build        # runs the data check first
+    npm test             # Vitest: distances, URLs, SEO output, data rules, and the build-time data check
+    npm run typecheck
+    npm run lint
     npm run start
 
 ## Structure

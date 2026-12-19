@@ -5,7 +5,8 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+// CHECK_DATA_ROOT lets the tests point the check at a throw-away copy of the data.
+const root = process.env.CHECK_DATA_ROOT || join(dirname(fileURLToPath(import.meta.url)), "..");
 const problems = [];
 const fail = (message) => problems.push(message);
 
