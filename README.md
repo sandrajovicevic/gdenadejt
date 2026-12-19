@@ -1,7 +1,56 @@
 # gdenadejt.rs
 
-Belgrade date ideas: curated places, a filterable map and ready-made routes. Next.js 16 (App Router), fully static,
-Serbian first with an English toggle. Map: MapLibre with OpenFreeMap tiles. No analytics, no cookies, no accounts.
+Belgrade date ideas: a curated map of places we actually went to, filters, and ready-made routes. Serbian first, English toggle.
+A personal side project, built end to end by me (product, data model, design, code, deployment).
+
+![Home page, desktop](docs/home.png)
+
+<img src="docs/home-mobile.png" alt="Home page on a phone" width="300">
+
+*Screenshots are taken from a local build; the map tiles come from a third-party server that was not reachable there, so the map area shows its plain fallback background with the real markers and clusters. On the live site the tiles load.*
+
+## What it is
+
+- 29 places we personally visited, plus 10 date routes (two or three stops, with walking times between them).
+- An interactive map (MapLibre, clustered markers) linked to filters: type of place, indoors or outdoors, part of town.
+- Static Next.js site: no accounts, no cookies, no analytics, no database.
+
+Stack: Next.js 16 (App Router) and React 19, TypeScript (strict), plain CSS, MapLibre GL with OpenFreeMap tiles, Supercluster,
+self-hosted fonts. Data pipeline in Python (Excel to JSON) and Node (build-time checks). Hosted on Vercel.
+
+## Decisions worth explaining
+
+- **No invented facts.** A place page shows only what we typed ourselves: our take, what to order, opening hours with the
+  date we checked them, what we spent. Google ratings, reviews, photos and any AI-drafted text are never imported. A missing
+  field is hidden, not filled in.
+- **The data is checked on every build.** `scripts/check_data.mjs` runs before `next build` and fails it on broken coordinates,
+  duplicate slugs, routes that point to missing places, or fields that need a stated basis (for example a "friendly to LGBT
+  guests" claim needs the reason written down, otherwise it is switched off).
+- **Fully static.** Every page is pre-rendered (about 90), so the site is fast, cheap to host and has nothing to attack on the
+  server side. The Excel master list is the single source; `scripts/import_places.py` turns it into the JSON the site reads.
+- **No cookies, no analytics.** There is nothing to consent to, and the privacy page can be honest and short.
+- **Safe by default for a pre-launch site.** Every page is `noindex` until a single environment variable is set, and
+  feature switches (donation strip, LGBT claim, sponsored places) are off until their content and basis exist.
+- **Security headers and a staged Content Security Policy.** An enforced policy for scripts, workers and framing, and the full
+  policy in report-only mode first, so a mistake cannot break the map.
+- **Accessibility.** Keyboard-reachable filters, skip link, visible focus, text contrast checked against the palette, and a
+  no-JavaScript fallback that lists every place.
+
+## What I learned
+
+- Treating the data as a product: separating "facts from a master list" from "things only the owners can say" made the
+  content workflow (a fill-in workbook keyed by slug) and the build-time checks fall out naturally.
+- MapLibre's web worker would not load under Next 16's Turbopack bundling. I fixed it by committing the worker file and pointing
+  MapLibre at it, and documented why so a dependency upgrade does not silently break the map.
+- Next 16 differs from older App Router code: route params are Promises, and the 404 for unknown languages needs the new global
+  not-found file. The repository's `AGENTS.md` warns about this for the same reason.
+- Deployment details matter: Vercel refused to build commits whose author email matched no GitHub account, and its free tier is
+  non-commercial only, which affects when ads or sponsors could be added.
+- Tests against reality: a map that works in a mock can still fail on mobile (filters filled the first screen, decorations
+  overlapped the heading), so I checked narrow screens and fixed layout rather than trusting desktop.
+- Developed with AI assistance (Claude); product decisions, content and review are mine.
+
+## Developer notes
 
 ## Run locally
 
@@ -88,5 +137,4 @@ address in `config.ts`, check the privacy text with a lawyer, then flip `CSP_ENF
 
 ## Deploy
 Any host for a static Next.js build works. For Vercel: import the repository (defaults work: Next.js, `npm run build`).
-Vercel's free Hobby plan is non-commercial only; upgrade before ads, sponsors or donations. Use a project account and project
-repository name, not a personal one, when the site is meant to stay anonymous.
+Vercel's free Hobby plan is non-commercial only; upgrade before ads, sponsors or donations. Commit author emails must match a GitHub account (use the GitHub noreply address) or Vercel blocks the deployment.
