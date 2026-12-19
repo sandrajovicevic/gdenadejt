@@ -5,9 +5,9 @@ A personal side project, built end to end by me (product, data model, design, co
 
 ![Home page, desktop](docs/home.png)
 
-<img src="docs/home-mobile.png" alt="Home page on a phone" width="300">
+![Interactive map with clustered markers](docs/map.png)
 
-*Screenshots are taken from a local build; the map tiles come from a third-party server that was not reachable there, so the map area shows its plain fallback background with the real markers and clusters. On the live site the tiles load.*
+<img src="docs/home-mobile.png" alt="Home page on a phone" width="300">
 
 ## What it is
 
