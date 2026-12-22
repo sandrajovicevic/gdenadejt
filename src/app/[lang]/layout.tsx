@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { LANGS, dictionaries, isLang } from "@/lib/i18n";
 import { DEFAULT_LANG } from "@/lib/site";
+import { Analytics } from "@vercel/analytics/next";
 import "../globals.css";
 
 // Only /sr and /en exist; any other first segment is a 404 (the global one, see app/global-not-found.tsx).
@@ -35,6 +36,7 @@ export default async function RootLayout({ children, params }: { children: React
           }}
         >{children}</ErrorCopy>
         <Footer lang={lang} dict={dict} />
+        <Analytics />
       </body>
     </html>
   );
