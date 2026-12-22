@@ -15,7 +15,7 @@ A personal side project, built end to end by me (product, data model, design, co
 
 - 29 places we personally visited, plus 10 date routes (two or three stops, with walking times between them).
 - An interactive map (MapLibre, clustered markers) linked to filters: type of place, indoors or outdoors, part of town.
-- Static Next.js site: no accounts, no cookies, no analytics, no database.
+- Static Next.js site: no accounts, no cookies, no database. Visits are counted with Vercel Web Analytics (cookie-free, aggregate only).
 
 Stack: Next.js 16 (App Router) and React 19, TypeScript (strict), plain CSS, MapLibre GL with OpenFreeMap tiles, Supercluster,
 self-hosted fonts. Data pipeline in Python (Excel to JSON) and Node (build-time checks). Hosted on Vercel.
@@ -30,7 +30,7 @@ self-hosted fonts. Data pipeline in Python (Excel to JSON) and Node (build-time 
   guests" claim needs the reason written down, otherwise it is switched off).
 - **Fully static.** Every page is pre-rendered (about 90), so the site is fast, cheap to host and has nothing to attack on the
   server side. The Excel master list is the single source; `scripts/import_places.py` turns it into the JSON the site reads.
-- **No cookies, no analytics.** There is nothing to consent to, and the privacy page can be honest and short.
+- **No cookies.** Visit counting uses Vercel Web Analytics, which sets no cookies and identifies a visitor only by a hash that resets daily, so there is nothing to consent to and the privacy page can stay short. The privacy page names the service.
 - **Safe by default for a pre-launch site.** Every page is `noindex` until a single environment variable is set, and
   feature switches (donation strip, LGBT claim, sponsored places) are off until their content and basis exist.
 - **Security headers and a staged Content Security Policy.** An enforced policy for scripts, workers and framing, and the full

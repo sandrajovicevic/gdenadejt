@@ -46,6 +46,7 @@ export default async function PrivacyPage({ params }: { params: Params }) {
       <p>{dict.privacyThirdIntro}</p>
       <ul>
         <li>{fmt(dict.privacyHosting, { host: HOSTING_PROVIDER })}</li>
+        <li>{dict.privacyAnalytics}</li>
         <li>{dict.privacyMap}</li>
         <li>{dict.privacyLinks}</li>
       </ul>

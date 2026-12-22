@@ -23,6 +23,6 @@ export const CONTACT_EMAIL: string | null = null;
 export const SUPPORT_URL: string | null = null;
 
 // Date of the last edit to the privacy page (YYYY-MM-DD). Update it whenever that text changes.
-export const PRIVACY_UPDATED = "2026-11-11";
+export const PRIVACY_UPDATED = "2026-12-22";
 
 export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}/`;
