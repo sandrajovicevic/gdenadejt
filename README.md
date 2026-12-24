@@ -3,7 +3,7 @@
 [![CI](https://github.com/sandrajovicevic/gdenadejt/actions/workflows/ci.yml/badge.svg)](https://github.com/sandrajovicevic/gdenadejt/actions/workflows/ci.yml)
 
 Belgrade date ideas: a curated map of places we actually went to, filters, and ready-made routes. Serbian first, English toggle.
-A personal side project, built end to end by me (product, data model, design, code, deployment).
+A personal side project, built end to end with AI assistance (Claude). Product decisions, content and review are mine.
 
 ![Home page, desktop](docs/home.png)
 
@@ -50,7 +50,6 @@ self-hosted fonts. Data pipeline in Python (Excel to JSON) and Node (build-time 
   non-commercial only, which affects when ads or sponsors could be added.
 - Tests against reality: a map that works in a mock can still fail on mobile (filters filled the first screen, decorations
   overlapped the heading), so I checked narrow screens and fixed layout rather than trusting desktop.
-- Developed with AI assistance (Claude); product decisions, content and review are mine.
 
 ## Developer notes
 
